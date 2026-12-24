@@ -1,0 +1,6 @@
+.env
+.env.*
+*.local.*
+credentials.json
+*.key
+service-account*.json
